@@ -1,3 +1,5 @@
-# Wiki
+# Mecatrónica
 
-Wiki de Álvaro Alonso para la asignatura Mcatrónica.
+Wiki de Álvaro Alonso para la asignatura Mecatrónica.
+
+## *Diseño 2D*
