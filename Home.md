@@ -7,7 +7,7 @@ Wiki de Álvaro Alonso para la asignatura Mecatrónica.
 En clase hemos visto varias técnicas de diseño 2D para poder aplicarlas en nuestro proyecto de la asignatura y en nuestro futuro laboral.
 Estos son algunos ejemplos de los ejercicios realizados en clase.
 
-![mosaico|10](https://github.com/aaalvarito/MECATRONICA-2023-2024/assets/72992206/6ade478d-2136-425b-b6c9-6826d125c23f)
+<img src="https://github.com/aaalvarito/MECATRONICA-2023-2024/assets/72992206/6ade478d-2136-425b-b6c9-6826d125c23f" width="50%" height="50%">
 
 ![dibujo|10](https://github.com/aaalvarito/MECATRONICA-2023-2024/assets/72992206/aaa1b731-e43c-43fc-bb1b-21f74ee6991a)
 
