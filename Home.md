@@ -59,5 +59,5 @@ Información adaptada de [Link](https://oberobot.wordpress.com/2012/04/22/estruc
 
 ## *Diseño 3D*
 
-Para aprender a diseñar objetos en 3D en clase empezamos con la técnica más sencilla, la geometría constructiva utilizando la herramienta Freecad, que es libre y multiplataforma. A continuación muestro algunos resultados de los ejercicios realizados en clase:
+Para aprender a diseñar objetos en 3D en clase empezamos con la técnica más sencilla, la geometría constructiva utilizando la herramienta Freecad, que es libre y multiplataforma. Hemos aprendido muchas técnicas de diseño útiles y a continuación muestro algunos resultados las piezas diseñadas en clase:
 
